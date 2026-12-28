@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>B2B Web Video Bitrate &amp; FFmpeg Spec Generator (MIT) — CCDEV Studio</title>
+  <meta name="description" content="Free client-side B2B web video bitrate calculator, safe-zone checklist, and +faststart bt709 FFmpeg command generator for SaaS hero loops, LinkedIn ads, and Product Hunt launches." />
+  <link rel="canonical" href="https://ccdev-studio.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="B2B Web Video Bitrate &amp; FFmpeg Spec Generator" />
+  <meta property="og:description" content="Generate +faststart, yuv420p, bt709 H.264 FFmpeg commands and bitrate budgets locally in your browser." />
+  <meta property="og:url" content="https://ccdev-studio.github.io/" />
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="./assets/specs.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "B2B Web Video Bitrate, Safe-Zone & FFmpeg Command Generator", "url": "https://ccdev-studio.github.io/", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free MIT-licensed client-side calculator producing +faststart bt709 H.264 FFmpeg commands and bitrate budgets for SaaS hero videos, LinkedIn ads, and Product Hunt launches."}</script>
+</head>
+<body>
+  <main class="wrap">
+    <span class="eyebrow">MIT OPEN-SOURCE REFERENCE · CCDEV-STUDIO</span>
+    <h1>B2B Web Video Bitrate, Safe-Zone &amp; FFmpeg Command Generator</h1>
+    <p class="lead">Compute crisp H.264 target bitrates, mobile safe zones, and copy-paste <code>+faststart</code> / <code>bt709</code> encoding commands for SaaS homepage loops, LinkedIn ads, and Product Hunt galleries — maintained by <a href="https://ccdev.uk/">CCDEV Studio</a>.</p>
+
+    <section class="card card-g" aria-label="Interactive Encoding Spec Generator">
+      <div class="grid">
+        <div>
+          <label for="s-preset">Target Surface Preset</label>
+          <select id="s-preset"><option value="saas_hero_16x9" selected>SaaS Homepage Hero Loop (16:9)</option><option value="linkedin_square_1x1">LinkedIn Sponsored Square (1:1)</option><option value="vertical_feed_9x16">Mobile Vertical Feed (9:16)</option><option value="product_hunt_16x9">Product Hunt Gallery (16:9)</option></select>
+        </div>
+        <div>
+          <label for="s-dur">Duration (seconds, 1–3600)</label>
+          <input id="s-dur" type="number" min="1" max="3600" step="1" value="12" />
+        </div>
+        <div>
+          <label for="s-mb">Target File Cap (MB, 1–500)</label>
+          <input id="s-mb" type="number" min="1" max="500" step="0.5" value="10" />
+        </div>
+        <div>
+          <label for="s-audio">Audio Bitrate (kbps, 0–320)</label>
+          <input id="s-audio" type="number" min="0" max="320" step="32" value="128" />
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="chip"><div class="k">Target Video Bitrate</div><div class="v" id="o-vkb">6,699 kbps</div></div>
+        <div class="chip"><div class="k">Maxrate / Bufsize</div><div class="v" id="o-max">8,374 / 13,398k</div></div>
+        <div class="chip"><div class="k">Master Frame</div><div class="v" id="o-dim">1920×1080</div></div>
+      </div>
+
+      <p id="o-note" style="font-size:.86rem;color:var(--m);margin:0 0 8px"></p>
+      <label for="o-cmd">Copy-Ready FFmpeg Command</label>
+      <pre id="o-cmd"></pre>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+        <button type="button" class="btn" id="btn-copy">Copy FFmpeg Command</button>
+        <a class="btn btn-g" href="https://github.com/ccdev-studio/b2b-video-web-specs" target="_blank" rel="noopener noreferrer">View Python CLI on GitHub →</a>
+        <a class="btn btn-g" href="./datasets/">Open Pricing Dataset (CC-BY-4.0)</a>
+      </div>
+    </section>
+
+    <h2>Published Reference Specs</h2>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Surface</th><th>Resolution</th><th>Default Len</th><th>Target Cap</th><th>Key Safe-Zone Rule</th></tr></thead>
+        <tbody>
+          <tr><td>SaaS Homepage Hero Loop (16:9)</td><td>1920×1080</td><td>12s</td><td>10 MB</td><td>Keep primary CTA/headline inside center 80%; always export +faststart with JPEG poster &lt; 90 KB.</td></tr><tr><td>LinkedIn Sponsored Square (1:1)</td><td>1080×1080</td><td>35s</td><td>18 MB</td><td>Reserve bottom 18% free of captions/KPIs so mobile LinkedIn overlays never crop copy.</td></tr><tr><td>Mobile Vertical Feed (9:16)</td><td>1080×1920</td><td>30s</td><td>20 MB</td><td>Top 12% &amp; bottom 20% hold platform UI; lock headlines at &gt;= 34px inside middle safe zone.</td></tr><tr><td>Product Hunt Gallery (16:9)</td><td>1920×1080</td><td>60s</td><td>32 MB</td><td>Hook on the concrete problem screen at 0.0s; show product payoff before 20s.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Complete B2B Animation &amp; Launch Video Reference Directory</h2>
+    <p style="color:var(--m);font-size:.92rem;margin:0 0 8px">Explore full production guides, fixed async USD/GBP pricing, and 1080p showreels directly on <a href="https://ccdev.uk/">https://ccdev.uk/</a>:</p>
+    <ul class="dir">
+      <li><a href="https://ccdev.uk/"><strong>CCDEV Studio Homepage</strong> — 1080p Showreels, Fixed Packages &amp; Interactive Scope Estimator</a></li>
+      <li><a href="https://ccdev.uk/saas-launch-video-cost/">SaaS Launch Video Cost &amp; Turnaround Benchmarks (2026–2027)</a> — 2026 Commercial Pricing Guide</li><li><a href="https://ccdev.uk/b2b-explainer-video-production/">B2B &amp; AI Product Explainer Video Production: From Technical Brief to Mastered Film</a> — Production Architecture</li><li><a href="https://ccdev.uk/animated-product-demo-vs-screen-recording/">Animated SaaS Product Demos vs. Raw Screen Recordings: Which Converts Better?</a> — Format Comparison</li><li><a href="https://ccdev.uk/motion-design-retainer-vs-agency/">Monthly B2B Motion Design Retainer vs. Per-Project Video Agency: Cost-Per-Asset Math</a> — Retention &amp; Unit Economics</li><li><a href="https://ccdev.uk/product-hunt-launch-video-production/">Product Hunt &amp; Seed Launch Video Production: Gallery Specs, Hook Timing &amp; 7-Day Sprint</a> — Launch Day Playbook</li><li><a href="https://ccdev.uk/cybersecurity-ai-explainer-video-agency/">Cybersecurity, DevTools &amp; AI Infrastructure Explainer Videos Without Cartoon Fluff</a> — Technical B2B Motion</li><li><a href="https://ccdev.uk/linkedin-b2b-video-ad-specs-production/">B2B LinkedIn Video Ad Production: Mute-First Specs, 3-Hook Testing &amp; Unit Economics</a> — Paid Social Creative</li><li><a href="https://ccdev.uk/homepage-hero-video-saas-conversion/">SaaS Homepage Hero Video Production: Load Speed, Loop Engineering &amp; Conversion</a> — Web Performance &amp; Ux</li><li><a href="https://ccdev.uk/b2b-video-pricing-dataset/">2026–2027 B2B SaaS Video Pricing &amp; Turnaround Benchmark Dataset</a> — Open Benchmark Dataset · Cc-By-4.0</li>
+    </ul>
+
+    <h2>Companion Interactive B2B Sales-Engineering Studios (100% Source IP)</h2>
+    <p style="color:var(--m);font-size:.92rem;margin:0 0 8px">Zero-backend, OWASP-hardened web assets delivered asynchronously in 4–7 business days with 100% source code ownership:</p>
+    <ul class="dir">
+      <li><a href="https://roi.ccdev.uk/"><strong>CCDEV ROI Studio (roi.ccdev.uk)</strong> — Interactive B2B ROI Calculators &amp; 1-Click CFO Business-Case PDF Engines ($1,950 fixed)</a></li>
+      <li><a href="https://trust.ccdev.uk/"><strong>CCDEV Trust Studio (trust.ccdev.uk)</strong> — Self-Hosted Enterprise Security &amp; Trust Portals With Live CISO Q&amp;A Search ($2,450 fixed)</a></li>
+      <li><a href="https://demo.ccdev.uk/"><strong>CCDEV Demo Studio (demo.ccdev.uk)</strong> — Sub-50KB Interactive Product Sandboxes &amp; Guided Tours With Zero CWV Drag ($2,250 fixed)</a></li>
+    </ul>
+
+    <footer>Independent Open-Source Notice: Bitrate budgets, encoding commands, and pricing benchmarks are for educational and planning purposes only — not personalized tax, legal, financial, CPA, or formal certification advice. All third-party product names and trademarks belong to their respective owners with no affiliation or endorsement implied. Privacy Notice: This static reference tool runs 100% locally in your browser with zero tracking cookies and transmits zero form or analytics data.</footer>
+  </main>
+<script>
+(function () {
+  "use strict";
+  const P = {"saas_hero_16x9": {"label": "SaaS Homepage Hero Loop (16:9)", "width": 1920, "height": 1080, "fps": 30, "default_sec": 12, "target_mb": 10.0, "audio_kbps": 128, "safe_note": "Keep primary CTA/headline inside center 80%; always export +faststart with JPEG poster < 90 KB.", "crf": 22}, "linkedin_square_1x1": {"label": "LinkedIn Sponsored Square (1:1)", "width": 1080, "height": 1080, "fps": 30, "default_sec": 35, "target_mb": 18.0, "audio_kbps": 128, "safe_note": "Reserve bottom 18% free of captions/KPIs so mobile LinkedIn overlays never crop copy.", "crf": 21}, "vertical_feed_9x16": {"label": "Mobile Vertical Feed (9:16)", "width": 1080, "height": 1920, "fps": 30, "default_sec": 30, "target_mb": 20.0, "audio_kbps": 128, "safe_note": "Top 12% & bottom 20% hold platform UI; lock headlines at >= 34px inside middle safe zone.", "crf": 21}, "product_hunt_16x9": {"label": "Product Hunt Gallery (16:9)", "width": 1920, "height": 1080, "fps": 30, "default_sec": 60, "target_mb": 32.0, "audio_kbps": 160, "safe_note": "Hook on the concrete problem screen at 0.0s; show product payoff before 20s.", "crf": 20}};
+  const clamp = (raw, lo, hi, fb) => {
+    const v = Number(String(raw ?? "").trim());
+    return Number.isFinite(v) ? Math.max(lo, Math.min(hi, v)) : fb;
+  };
+  function syncPreset() {
+    const k = document.getElementById("s-preset").value;
+    const p = P[k] || P.saas_hero_16x9;
+    document.getElementById("s-dur").value = String(p.default_sec);
+    document.getElementById("s-mb").value = String(p.target_mb);
+    document.getElementById("s-audio").value = String(p.audio_kbps);
+    render();
+  }
+  function render() {
+    const k = document.getElementById("s-preset").value;
+    const p = P[k] || P.saas_hero_16x9;
+    const dur = clamp(document.getElementById("s-dur").value, 1, 3600, p.default_sec);
+    const mb = clamp(document.getElementById("s-mb").value, 1, 500, p.target_mb);
+    const ak = Math.round(clamp(document.getElementById("s-audio").value, 0, 320, p.audio_kbps));
+    const totalKbps = (mb * 8192) / dur;
+    const vkb = Math.max(250, Math.round(totalKbps - ak));
+    const maxK = Math.round(vkb * 1.25);
+    const bufK = Math.round(vkb * 2);
+    document.getElementById("o-vkb").textContent = vkb.toLocaleString("en-US") + " kbps";
+    document.getElementById("o-max").textContent = maxK.toLocaleString("en-US") + " / " + bufK.toLocaleString("en-US") + "k";
+    document.getElementById("o-dim").textContent = p.width + "×" + p.height;
+    document.getElementById("o-note").textContent = "Safe zone: " + p.safe_note;
+    const audioPart = ak > 0 ? `-c:a aac -b:a ${ak}k` : "-an";
+    document.getElementById("o-cmd").textContent =
+      `ffmpeg -i master.mov -vf scale=${p.width}:${p.height} -r ${p.fps} -c:v libx264 -b:v ${vkb}k -maxrate ${maxK}k -bufsize ${bufK}k -pix_fmt yuv420p -colorspace bt709 -movflags +faststart ${audioPart} ${k}.mp4`;
+  }
+  document.getElementById("s-preset").addEventListener("change", syncPreset);
+  ["s-dur", "s-mb", "s-audio"].forEach((id) => {
+    document.getElementById(id).addEventListener("input", render);
+    document.getElementById(id).addEventListener("change", render);
+  });
+  document.getElementById("btn-copy").addEventListener("click", (e) => {
+    const txt = document.getElementById("o-cmd").textContent || "";
+    navigator.clipboard?.writeText(txt).catch(() => {});
+    e.currentTarget.textContent = "Copied ✓";
+    setTimeout(() => { e.currentTarget.textContent = "Copy FFmpeg Command"; }, 1500);
+  });
+  syncPreset();
+})();
+</script>
+</body>
+</html>

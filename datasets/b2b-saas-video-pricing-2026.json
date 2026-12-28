@@ -1,0 +1,83 @@
+{
+  "dataset": "2026-2027 B2B SaaS Video Pricing & Turnaround Benchmarks",
+  "license": "CC-BY-4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0/",
+  "publisher": "CCDEV Studio",
+  "attribution_url": "https://ccdev.uk/b2b-video-pricing-dataset/",
+  "updated_date": "2026-12-24",
+  "notes": "Illustrative budgeting benchmarks synthesizing posted late-2026 studio rate cards, survey ranges ($4,000-$5,400 median 60s explainer), and CCDEV fixed-fee tiers.",
+  "records": [
+    {
+      "tier_id": "diy_template_editors",
+      "model_name": "DIY / Template Editors",
+      "runtime_seconds_range": "30-60",
+      "price_low_usd": 200,
+      "price_high_usd": 900,
+      "turnaround_days_low": 3,
+      "turnaround_days_high": 7,
+      "included_aspects": "Usually 1 crop",
+      "typical_rush_surcharge": "Low (internal team time)",
+      "updated_date": "2026-12-24"
+    },
+    {
+      "tier_id": "ccdev_launch_ad_sprint",
+      "model_name": "CCDEV Launch & Ad Sprint",
+      "runtime_seconds_range": "30-45",
+      "price_low_usd": 1450,
+      "price_high_usd": 1450,
+      "turnaround_days_low": 5,
+      "turnaround_days_high": 7,
+      "included_aspects": "16:9, 9:16, 1:1",
+      "typical_rush_surcharge": "48h priority lane +$550",
+      "updated_date": "2026-12-24"
+    },
+    {
+      "tier_id": "ccdev_flagship_explainer",
+      "model_name": "CCDEV Flagship Explainer",
+      "runtime_seconds_range": "60-90",
+      "price_low_usd": 2450,
+      "price_high_usd": 2450,
+      "turnaround_days_low": 10,
+      "turnaround_days_high": 10,
+      "included_aspects": "16:9, 9:16, 1:1 + 3 social cuts",
+      "typical_rush_surcharge": "48h priority lane +$550",
+      "updated_date": "2026-12-24"
+    },
+    {
+      "tier_id": "specialist_saas_boutiques",
+      "model_name": "Specialist SaaS Boutiques",
+      "runtime_seconds_range": "60-90",
+      "price_low_usd": 2000,
+      "price_high_usd": 4745,
+      "turnaround_days_low": 10,
+      "turnaround_days_high": 21,
+      "included_aspects": "1-2 ratios typical",
+      "typical_rush_surcharge": "25%-40% surcharge",
+      "updated_date": "2026-12-24"
+    },
+    {
+      "tier_id": "mid_market_custom_studios",
+      "model_name": "Mid-Market Custom Studios",
+      "runtime_seconds_range": "60-90",
+      "price_low_usd": 3500,
+      "price_high_usd": 10000,
+      "turnaround_days_low": 28,
+      "turnaround_days_high": 42,
+      "included_aspects": "Extra cuts billed separately",
+      "typical_rush_surcharge": "25%-50% surcharge",
+      "updated_date": "2026-12-24"
+    },
+    {
+      "tier_id": "enterprise_full_service_agencies",
+      "model_name": "Enterprise Full-Service Agencies",
+      "runtime_seconds_range": "60-120",
+      "price_low_usd": 12000,
+      "price_high_usd": 45000,
+      "turnaround_days_low": 42,
+      "turnaround_days_high": 84,
+      "included_aspects": "Full campaign quote",
+      "typical_rush_surcharge": "50%+ rush escalation",
+      "updated_date": "2026-12-24"
+    }
+  ]
+}

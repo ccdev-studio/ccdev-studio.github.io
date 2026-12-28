@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ccdev-studio.github.io/sitemap.xml
