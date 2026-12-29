@@ -22,9 +22,9 @@
     const durEl = document.getElementById("s-dur");
     const mbEl = document.getElementById("s-mb");
     const akEl = document.getElementById("s-audio");
-    const dur = clamp(durEl.value, 1, 3600, p.default_sec);
-    const mb = clamp(mbEl.value, 1, 500, p.target_mb);
-    const ak = Math.round(clamp(akEl.value, 0, 320, p.audio_kbps));
+    const dur = clamp(durEl.value, 0.5, 3600, p.default_sec);
+    const mb = clamp(mbEl.value, 0.1, 500, p.target_mb);
+    const ak = Math.round(clamp(akEl.value, 0, 512, p.audio_kbps));
     if (syncDom) {
       durEl.value = String(dur);
       mbEl.value = String(mb);
@@ -34,13 +34,17 @@
     const vkb = Math.max(250, Math.min(100000, Math.round(totalKbps - ak)));
     const maxK = Math.round(vkb * 1.25);
     const bufK = Math.round(vkb * 2);
+    const minPossibleMb = ((250 + ak) * dur) / 8192;
+    const warn = minPossibleMb > mb + 1e-9
+      ? ` — Warning: target ${mb} MB is below floor bitrate (~${minPossibleMb.toFixed(2)} MB min at 250k video + ${ak}k audio).`
+      : "";
     document.getElementById("o-vkb").textContent = vkb.toLocaleString("en-US") + " kbps";
     document.getElementById("o-max").textContent = maxK.toLocaleString("en-US") + " / " + bufK.toLocaleString("en-US") + "k";
     document.getElementById("o-dim").textContent = p.width + "×" + p.height;
-    document.getElementById("o-note").textContent = "Safe zone: " + p.safe_note;
+    document.getElementById("o-note").textContent = "Safe zone: " + p.safe_note + warn;
     const audioPart = ak > 0 ? `-c:a aac -b:a ${ak}k` : "-an";
     document.getElementById("o-cmd").textContent =
-      `ffmpeg -i master.mov -vf scale=${p.width}:${p.height} -r ${p.fps} -c:v libx264 -b:v ${vkb}k -maxrate ${maxK}k -bufsize ${bufK}k -pix_fmt yuv420p -colorspace bt709 -movflags +faststart ${audioPart} ${k}.mp4`;
+      `ffmpeg -i master.mov -vf scale=${p.width}:${p.height} -r ${p.fps} -c:v libx264 -b:v ${vkb}k -maxrate ${maxK}k -bufsize ${bufK}k -pix_fmt yuv420p -colorspace bt709 -color_primaries bt709 -color_trc bt709 -movflags +faststart ${audioPart} ${k}.mp4`;
   }
   function fallbackCopy(txt) {
     try {
