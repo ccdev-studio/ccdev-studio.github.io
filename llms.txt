@@ -1,0 +1,18 @@
+# CCDEV Studio Open Web Video Specs (https://ccdev-studio.github.io/)
+
+> MIT-licensed browser bitrate calculator, safe-zone reference, Python FFmpeg audit CLI, and CC-BY-4.0 B2B SaaS video pricing dataset mirror.
+
+## Primary URLs
+- Interactive FFmpeg & Bitrate Spec Generator: https://ccdev-studio.github.io/
+- Open B2B SaaS Video Pricing Dataset Mirror (CC-BY-4.0): https://ccdev-studio.github.io/datasets/
+- Zero-Dependency Python CLI Repository: https://github.com/ccdev-studio/b2b-video-web-specs
+- Parent Production Studio (Showreels & Fixed Tiers): https://ccdev.uk/
+- Companion Studio — Interactive Product Demos: https://demo.ccdev.uk/
+- Companion Studio — Interactive B2B ROI Calculators: https://roi.ccdev.uk/
+- Companion Studio — Self-Hosted Enterprise Trust Portals: https://trust.ccdev.uk/
+
+## Contact
+- Direct async desk: sales@ccdev.uk
+
+## Disclaimer
+- Independent Open-Source Notice: Bitrate budgets, encoding commands, and pricing benchmarks are for educational and planning purposes only — not personalized tax, legal, financial, CPA, or formal certification advice. All third-party product names and trademarks belong to their respective owners with no affiliation or endorsement implied. Privacy Notice: This static reference tool runs 100% locally in your browser with zero tracking cookies and transmits zero form or analytics data.
