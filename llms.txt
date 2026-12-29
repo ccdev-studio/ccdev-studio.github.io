@@ -1,11 +1,14 @@
-# CCDEV Studio Open Web Video Specs (https://ccdev-studio.github.io/)
+# CCDEV Studio Open Web Video Specs & Web Clearance OSS (https://ccdev-studio.github.io/)
 
-> MIT-licensed browser bitrate calculator, safe-zone reference, Python FFmpeg audit CLI, and CC-BY-4.0 B2B SaaS video pricing dataset mirror.
+> MIT-licensed browser bitrate calculator, OWASP _headers & strict CSP generator, Python FFmpeg audit CLI, passive 6-header checker CLI, and CC-BY-4.0 B2B SaaS video pricing dataset mirror.
 
 ## Primary URLs
 - Interactive FFmpeg & Bitrate Spec Generator: https://ccdev-studio.github.io/
+- Interactive OWASP _headers & Strict CSP Policy Generator: https://ccdev-studio.github.io/web-clearance/
 - Open B2B SaaS Video Pricing Dataset Mirror (CC-BY-4.0): https://ccdev-studio.github.io/datasets/
-- Zero-Dependency Python CLI Repository: https://github.com/ccdev-studio/b2b-video-web-specs
+- Zero-Dependency Video Spec Python CLI: https://github.com/ccdev-studio/b2b-video-web-specs
+- Passive 6-Header HTTPS Checker CLI (MIT): https://github.com/ccdev-studio/web-clearance-lite
+- CCDEV Clearance (Free Live Scanner & 32-Check Local Pro CLI): https://audit.ccdev.uk/
 - Parent Production Studio (Showreels & Fixed Tiers): https://ccdev.uk/
 - Companion Studio — Interactive Product Demos: https://demo.ccdev.uk/
 - Companion Studio — Interactive B2B ROI Calculators: https://roi.ccdev.uk/

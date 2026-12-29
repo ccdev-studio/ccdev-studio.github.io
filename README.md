@@ -1,8 +1,10 @@
-# ccdev-studio.github.io — B2B Web Video Specs & FFmpeg Command Generator
+# ccdev-studio.github.io — B2B Web Video Specs & OWASP Security Header Generator
 
-Free MIT-licensed tool & open reference hub maintained by [CCDEV Studio](https://ccdev.uk/).
+Free MIT-licensed developer utilities & open reference hub maintained by [CCDEV Studio](https://ccdev.uk/).
 
-- Live Tool: https://ccdev-studio.github.io/
+- Live FFmpeg & Bitrate Spec Tool: https://ccdev-studio.github.io/
+- Live OWASP _headers & Strict CSP Generator: https://ccdev-studio.github.io/web-clearance/
+- CCDEV Clearance (Free Live Pre-Launch Scanner & 32-Check Local CLI): https://audit.ccdev.uk/
 - Canonical Pricing Dataset (CC-BY-4.0): https://ccdev.uk/b2b-video-pricing-dataset/
 - CCDEV ROI Studio (Interactive B2B ROI Calculators & CFO PDFs): https://roi.ccdev.uk/
 - CCDEV Trust Studio (Self-Hosted Security & Trust Portals): https://trust.ccdev.uk/

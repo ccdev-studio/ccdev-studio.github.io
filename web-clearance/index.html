@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>OWASP _headers &amp; Strict CSP Generator (MIT) | CCDEV Clearance OSS</title>
+  <meta name="description" content="Generate hardened Cloudflare Pages _headers, Vercel vercel.json, and strict script-src 'self' CSP policies locally in your browser. Paired with CCDEV Clearance." />
+  <link rel="canonical" href="https://ccdev-studio.github.io/web-clearance/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="CCDEV Studio Open Specs" />
+  <meta property="og:title" content="OWASP _headers &amp; Strict CSP Generator (MIT)" />
+  <meta property="og:description" content="Generate strict OWASP security headers and /embed/* frame-ancestors overrides for Cloudflare Pages, Vercel, and Netlify." />
+  <meta property="og:url" content="https://ccdev-studio.github.io/web-clearance/" />
+  <meta property="og:image" content="https://audit.ccdev.uk/og-audit-studio.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="OWASP _headers &amp; Strict CSP Generator (MIT)" />
+  <meta name="twitter:description" content="Free client-side OWASP CSP &amp; _headers builder for US &amp; European SaaS launches." />
+  <meta name="twitter:image" content="https://audit.ccdev.uk/og-audit-studio.png" />
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="../assets/specs.css" />
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "OWASP _headers & Strict CSP Policy Generator (MIT)", "url": "https://ccdev-studio.github.io/web-clearance/", "image": "https://audit.ccdev.uk/og-audit-studio.png", "applicationCategory": "DeveloperApplication", "operatingSystem": "Web", "areaServed": ["US", "GB", "EU"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "description": "Free MIT-licensed client-side OWASP security header and strict script-src 'self' CSP generator for Cloudflare Pages, Vercel, and Netlify static deployments."}</script>
+</head>
+<body>
+  <main class="wrap">
+    <span class="eyebrow">MIT OPEN-SOURCE SECURITY UTILITY · CCDEV-STUDIO</span>
+    <h1>OWASP Security Headers &amp; Strict CSP Policy Generator</h1>
+    <p class="lead">Generate production-ready <code>_headers</code> or <code>vercel.json</code> policies enforcing <code>script-src 'self'</code>, HSTS, zero-cookie hygiene, and safe <code>/embed/*</code> iframe overrides — maintained by <a href="https://audit.ccdev.uk/">CCDEV Clearance</a>.</p>
+
+    <section class="card card-g" aria-label="Interactive OWASP Header Builder">
+      <div class="grid">
+        <div>
+          <label for="c-host">Deployment Host</label>
+          <select id="c-host">
+            <option value="cloudflare" selected>Cloudflare Pages (_headers)</option>
+            <option value="vercel">Vercel / Next.js (vercel.json)</option>
+            <option value="netlify">Netlify (_headers)</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-embed">Iframe Embedding Mode</label>
+          <select id="c-embed">
+            <option value="none" selected>Strict DENY (No Embedding)</option>
+            <option value="embed_route">Root DENY + Allow /embed/* Widget</option>
+          </select>
+        </div>
+        <div>
+          <label for="c-analytics">Cookie-Free Analytics</label>
+          <select id="c-analytics">
+            <option value="none" selected>Zero External Scripts (Strictest)</option>
+            <option value="cf_rum">Allow Cloudflare Web Analytics (Cookie-Free)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="stats">
+        <div class="chip"><div class="k">Target Config File</div><div class="v" id="c-fname">dist/_headers</div></div>
+        <div class="chip"><div class="k">Clickjacking Mode</div><div class="v" id="c-mode">Strict DENY</div></div>
+        <div class="chip"><div class="k">CSP Script Policy</div><div class="v" id="c-script">script-src 'self'</div></div>
+      </div>
+
+      <label for="c-out">Copy-Ready Edge Security Policy</label>
+      <pre id="c-out"></pre>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
+        <button type="button" class="btn" id="c-copy">Copy Security Headers</button>
+        <a class="btn btn-g" href="https://audit.ccdev.uk/#scanner">Run Free Live URL Clearance Scan →</a>
+        <a class="btn btn-g" href="https://github.com/ccdev-studio/web-clearance-lite" target="_blank" rel="noopener noreferrer">View Lite Python CLI on GitHub ↗</a>
+      </div>
+    </section>
+
+    <h2>Open-Source Lite vs. CCDEV Clearance Pro</h2>
+    <div class="tw">
+      <table>
+        <thead><tr><th>Capability</th><th>web-clearance-lite (MIT Free)</th><th>CCDEV Clearance Pro (audit.ccdev.uk)</th></tr></thead>
+        <tbody>
+          <tr><td>Passive 6-Header HTTPS Check</td><td>Included (Python stdlib CLI)</td><td>Included + Live Edge Scanner + 32 Local Checks</td></tr>
+          <tr><td>Multi-Page 5-Gram Doorway SEO Math</td><td>Not included</td><td>Included (&lt; 0.35 vis/raw, &lt; 0.75 DOM bounds)</td></tr>
+          <tr><td>Source Secret &amp; DOM-XSS Sink Scanner</td><td>Not included</td><td>Included (100% local, zero code uploaded)</td></tr>
+          <tr><td>Copy-Paste AI Fix Prompts + SKILL.md</td><td>Not included</td><td>Included for Cursor, Claude Code &amp; Antigravity</td></tr>
+          <tr><td>Offline HTML Launch Clearance Certificate</td><td>Not included</td><td>Included (Builder 3 seats / Agency 15 seats)</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>Pre-Launch Security, GDPR &amp; SEO Guides on audit.ccdev.uk</h2>
+    <ul class="dir">
+      <li><a href="https://audit.ccdev.uk/"><strong>CCDEV Clearance Home</strong> — Free Live 6-Check Edge URL Scanner &amp; 32-Check Local Pro CLI</a></li>
+      <li><a href="https://audit.ccdev.uk/vibe-coding-security-seo-pre-launch-checklist/">Vibe-Coding Security &amp; SEO Pre-Launch Checklist for US &amp; European AI-Built SaaS Apps</a> — Us &amp; European Ai Saas Launch Gate</li><li><a href="https://audit.ccdev.uk/programmatic-seo-doorway-similarity-thresholds/">Programmatic SEO Similarity Thresholds: Stopping Scaled Content &amp; Doorway Penalties</a> — Us &amp; Eu Anti-Penalty Seo Math</li><li><a href="https://audit.ccdev.uk/cloudflare-pages-workers-owasp-csp-headers-guide/">Cloudflare Pages &amp; Workers OWASP CSP, Embed &amp; Edge Relay Hardening Guide</a> — Us &amp; Eu Edge Security Architecture</li><li><a href="https://audit.ccdev.uk/cursor-lovable-bolt-production-security-gdpr-audit/">Cursor, Lovable &amp; Bolt Production Security and US/EU GDPR Pre-Launch Audit</a> — Ai Ide &amp; App Builder Security</li><li><a href="https://audit.ccdev.uk/vercel-nextjs-vs-cloudflare-owasp-security-headers/">Vercel &amp; Next.js vs. Cloudflare Pages: OWASP Security Headers &amp; Edge Routing Matrix</a> — Hosting Security Benchmark</li><li><a href="https://audit.ccdev.uk/web-agency-client-handoff-security-seo-checklist/">Web Agency Client Handoff Checklist: Security, GDPR Hygiene &amp; Anti-Penalty SEO Clearance</a> — Agency Qa &amp; Client Handoff</li>
+    </ul>
+
+    <p style="margin-top:18px"><a href="../">← Back to CCDEV Studio Open Specs Home</a></p>
+    <footer>Independent Open-Source Notice: Bitrate budgets, encoding commands, and pricing benchmarks are for educational and planning purposes only — not personalized tax, legal, financial, CPA, or formal certification advice. All third-party product names and trademarks belong to their respective owners with no affiliation or endorsement implied. Privacy Notice: This static reference tool runs 100% locally in your browser with zero tracking cookies and transmits zero form or analytics data.</footer>
+  </main>
+  <script src="../assets/clearance_oss.js" defer></script>
+</body>
+</html>
