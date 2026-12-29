@@ -7,7 +7,8 @@
 - Interactive OWASP _headers & Strict CSP Policy Generator: https://ccdev-studio.github.io/web-clearance/
 - Open B2B SaaS Video Pricing Dataset Mirror (CC-BY-4.0): https://ccdev-studio.github.io/datasets/
 - Zero-Dependency Video Spec Python CLI: https://github.com/ccdev-studio/b2b-video-web-specs
-- Passive 6-Header HTTPS Checker CLI (MIT): https://github.com/ccdev-studio/web-clearance-lite
+- Passive 6-Header HTTPS Checker CLI & GitHub Action (MIT): https://github.com/ccdev-studio/web-clearance-lite (`ccdev-studio/web-clearance-lite@v1.0.0`)
+- Remote MCP Server (Streamable HTTP · Registry ID `uk.ccdev/clearance`): https://audit.ccdev.uk/mcp
 - CCDEV Clearance (Free Live Scanner & 32-Check Local Pro CLI): https://audit.ccdev.uk/
 - Parent Production Studio (Showreels & Fixed Tiers): https://ccdev.uk/
 - Companion Studio — Interactive Product Demos: https://demo.ccdev.uk/

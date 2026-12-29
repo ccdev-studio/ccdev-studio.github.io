@@ -65,9 +65,26 @@
       <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:10px">
         <button type="button" class="btn" id="c-copy">Copy Security Headers</button>
         <a class="btn btn-g" href="https://audit.ccdev.uk/#scanner">Run Free Live URL Clearance Scan →</a>
-        <a class="btn btn-g" href="https://github.com/ccdev-studio/web-clearance-lite" target="_blank" rel="noopener noreferrer">View Lite Python CLI on GitHub ↗</a>
+        <a class="btn btn-g" href="https://github.com/ccdev-studio/web-clearance-lite" target="_blank" rel="noopener noreferrer">View Action &amp; CLI on GitHub ↗</a>
       </div>
     </section>
+
+    <h2>GitHub Action &amp; Remote MCP Server (Zero-Install)</h2>
+    <div class="grid">
+      <section class="card">
+        <label>GitHub Actions CI Step (<code>ccdev-studio/web-clearance-lite@v1.0.0</code>)</label>
+        <pre>- name: Passive OWASP Header Clearance
+  uses: ccdev-studio/web-clearance-lite@v1.0.0
+  with:
+    url: https://your-saas-app.com
+    min_score: "80"
+    fail_below_min: "false"</pre>
+      </section>
+      <section class="card">
+        <label>Remote MCP Server (<code>uk.ccdev/clearance</code> · Cursor / Claude Code)</label>
+        <pre>{"mcpServers": {"ccdev-clearance": {"type": "http", "url": "https://audit.ccdev.uk/mcp"}}}</pre>
+      </section>
+    </div>
 
     <h2>Open-Source Lite vs. CCDEV Clearance Pro</h2>
     <div class="tw">

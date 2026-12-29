@@ -1,6 +1,28 @@
 /* CCDEV Studio Open-Source OWASP _headers & CSP Policy Generator — 0 External Requests */
 (function () {
   "use strict";
+  function fallbackCopy(str) {
+    var ta = document.createElement("textarea");
+    ta.value = str;
+    ta.setAttribute("readonly", "");
+    ta.style.position = "fixed";
+    ta.style.top = "-9999px";
+    ta.style.left = "-9999px";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      ta.focus();
+      ta.select();
+      ta.setSelectionRange(0, str.length);
+      ok = Boolean(document.execCommand("copy"));
+    } catch (e) {
+      ok = false;
+    }
+    document.body.removeChild(ta);
+    return ok;
+  }
+
   function buildPolicy() {
     var hostType = (document.getElementById("c-host") || {}).value || "cloudflare";
     var embedMode = (document.getElementById("c-embed") || {}).value || "none";
@@ -82,11 +104,18 @@
   if (copyBtn) {
     copyBtn.addEventListener("click", function () {
       var txt = (document.getElementById("c-out") || {}).textContent || "";
+      function mark(ok) {
+        copyBtn.textContent = ok ? "Copied ✓" : "Press Ctrl+C";
+        setTimeout(function () { copyBtn.textContent = "Copy Security Headers"; }, 1800);
+      }
       if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
         navigator.clipboard.writeText(txt).then(function () {
-          copyBtn.textContent = "Copied ✓";
-          setTimeout(function () { copyBtn.textContent = "Copy Security Headers"; }, 1800);
-        }).catch(function () {});
+          mark(true);
+        }).catch(function () {
+          mark(fallbackCopy(txt));
+        });
+      } else {
+        mark(fallbackCopy(txt));
       }
     });
   }
