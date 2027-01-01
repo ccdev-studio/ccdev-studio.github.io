@@ -1,7 +1,7 @@
 tier_id,model_name,runtime_seconds_range,price_low_usd,price_high_usd,turnaround_days_low,turnaround_days_high,included_aspects,typical_rush_surcharge,updated_date
-diy_template_editors,DIY / Template Editors,30-60,200,900,3,7,Usually 1 crop,Low (internal team time),2026-12-29
-ccdev_launch_ad_sprint,CCDEV Launch & Ad Sprint,30-45,1450,1450,5,7,"16:9, 9:16, 1:1",48h priority lane +$550,2026-12-29
-ccdev_flagship_explainer,CCDEV Flagship Explainer,60-90,2450,2450,10,10,"16:9, 9:16, 1:1 + 3 social cuts",48h priority lane +$550,2026-12-29
-specialist_saas_boutiques,Specialist SaaS Boutiques,60-90,2000,4745,10,21,1-2 ratios typical,25%-40% surcharge,2026-12-29
-mid_market_custom_studios,Mid-Market Custom Studios,60-90,3500,10000,28,42,Extra cuts billed separately,25%-50% surcharge,2026-12-29
-enterprise_full_service_agencies,Enterprise Full-Service Agencies,60-120,12000,45000,42,84,Full campaign quote,50%+ rush escalation,2026-12-29
+diy_template_editors,DIY / Template Editors,30-60,200,900,3,7,Usually 1 crop,Low (internal team time),2027-01-01
+ccdev_launch_ad_sprint,CCDEV Launch & Ad Sprint,30-45,1450,1450,5,7,"16:9, 9:16, 1:1",48h priority lane +$550,2027-01-01
+ccdev_flagship_explainer,CCDEV Flagship Explainer,60-90,2450,2450,10,10,"16:9, 9:16, 1:1 + 3 social cuts",48h priority lane +$550,2027-01-01
+specialist_saas_boutiques,Specialist SaaS Boutiques,60-90,2000,4745,10,21,1-2 ratios typical,25%-40% surcharge,2027-01-01
+mid_market_custom_studios,Mid-Market Custom Studios,60-90,3500,10000,28,42,Extra cuts billed separately,25%-50% surcharge,2027-01-01
+enterprise_full_service_agencies,Enterprise Full-Service Agencies,60-120,12000,45000,42,84,Full campaign quote,50%+ rush escalation,2027-01-01
